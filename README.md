@@ -1,65 +1,127 @@
-# Hi there, I'm Habib! 👋
 
-I am a Full-Stack & AI Automation Engineer focused on building fluid, highly interactive web applications and intelligent commerce tools. 
+<div align="center">
 
-I specialize in building production-grade applications using the modern TypeScript ecosystem, and I leverage **AI-Assisted Workflows** to rapidly turn complex ideas into scalable, functional software.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a5f,100:2563eb&height=200&section=header&text=Habib%20Seid&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20SaaS%20Builder&descAlignY=60&descSize=16" width="100%" />
 
----
+<a href="https://github.com/habibi-code">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+software+that+solves+real+problems.;Full-Stack+Developer+%26+SaaS+Builder;Intelligent+Robotics+Student;Currently+building+Pagever." alt="Typing SVG" />
+</a>
 
-### 🚀 What I'm Up To
-- 🛠️ **Building:** [ChatSooq](https://github.com/habibi-code/chatsooq) — an AI-powered operating system automating conversational commerce for small businesses.
-- 🧠 **Exploring:** Deepening integrations between robust TypeScript backends and smart Python-driven AI agents.
-- ✍️ **Sharing:** Designing clear, actionable technical education content to empower the developer community.
+<br/>
 
----
+<a href="https://habibcode.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://github.com/habibi-code">
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-### 🛠️ Tech Stack & Tools
+</div>
 
-#### **Frontend Ecosystem**
-![](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![](https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+## About Me
 
-#### **Backend, AI & Databases**
-![](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+I'm a software developer and Intelligent Robotics student
+from Ethiopia, interested in building practical digital
+products and intelligent systems.
 
-#### **Workflow & Tools**
-![](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+My work focuses on full-stack development, software
+architecture, automation, and turning real-world problems
+into useful software.
 
----
-
-### 📌 Flagship Project
-
-#### 🚀 ChatSooq — AI-Powered Conversational Commerce
-An AI-driven commerce ecosystem built to help small business owners in Africa automate messaging-based sales (Telegram/WhatsApp) without forcing them to deal with the overhead of traditional websites.
-
-*   **The Problem:** Small merchants suffer massive drop-offs due to slow manual response times, chaotic order flows inside chat windows, and repetitive FAQ handling.
-*   **The Solution:** Generates ultra-lightweight, high-performance digital stores instantly, backed by an **AI Sales Assistant** built to handle context-aware customer queries, navigate catalog searches, and streamline orders 24/7.
-*   **Architecture Stack:** Next.js / React interactive storefronts seamlessly integrated into robust Express & Node.js backends, powered by Prisma ORM and PostgreSQL data models, alongside targeted Python AI processing modules.
-
-👉 **[Explore the ChatSooq Codebase](https://github.com/habibi-code/chatsooq)**
+- Currently building **Pagever**
+- Exploring software architecture and system design
+- Learning robotics, AI, and intelligent automation
+- Interested in SaaS, entrepreneurship, and product engineering
+- Open to meaningful collaborations and opportunities
 
 ---
 
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=habibi-code&show_icons=true&theme=tokyonight&hide_border=true" alt="Habib's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=habibi-code&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-</p>
+## Currently Building
+
+### Pagever
+
+> Professional academic documents, without the formatting struggle.
+
+Pagever is a local-first academic document productivity
+platform designed to simplify how students create,
+structure, format, and export academic documents.
+
+The goal is to let students focus on their academic work
+instead of spending hours formatting documents.
+
+**Core capabilities**
+
+- Structured academic document editing
+- Automated academic formatting
+- Custom university cover pages
+- Mathematical equation support
+- Native DOCX generation
+- Local-first document management
+
+[Explore Pagever →](https://github.com/habibi-code/pagever)
 
 ---
 
-### 📫 Let's Connect!
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habib-seid-2b906232a/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/habibi-code)
+## Engineering Toolkit
 
-*“The best way to predict the future is to build and automate it.”*
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=ts,js,python,cpp,html,css&theme=dark" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma&theme=dark" />
+
+**Development & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,vscode&theme=dark" />
+
+</div>
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=habibi-code&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=habibi-code&layout=compact&theme=github_dark&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=habibi-code&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/habibi-code/habibi-code/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/habibi-code/habibi-code/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/habibi-code/habibi-code/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+**Build with purpose. Learn relentlessly. Ship consistently.**
+
+<img src="https://komarev.com/ghpvc/?username=habibi-code&style=flat-square&color=2563eb&label=Profile+Views" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a5f,100:2563eb&height=100&section=footer" width="100%" />
+
+</div>
