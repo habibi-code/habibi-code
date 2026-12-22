@@ -58,7 +58,7 @@ instead of spending hours formatting documents.
 - Native DOCX generation
 - Local-first document management
 
-[Explore Pagever →](pagever.vercel.app)
+[Explore Pagever →](https://pagever.vercel.app)
 
 ---
 
