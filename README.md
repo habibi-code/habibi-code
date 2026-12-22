@@ -58,7 +58,7 @@ instead of spending hours formatting documents.
 - Native DOCX generation
 - Local-first document management
 
-[Explore Pagever →](https://github.com/habibi-code/pagever)
+[Explore Pagever →](pagever.vercel.app)
 
 ---
 
